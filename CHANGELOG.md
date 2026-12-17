@@ -1,5 +1,16 @@
 # Changelog
 
+## 2.5.6 — Economy Fix
+
+- Fixed missing upgrade buttons for enchanted equipment when PGM discounts are enabled.
+- Separated purchase and upgrade discounts, with a shared price setting of 1%, 50%, or 100% of the original cost.
+- Preserved the game's original payment currencies instead of removing gem payment options.
+- Preserved existing settings, profiles and save compatibility.
+- Reopen the shop after changing discount settings.
+- Winter Modern, Classic, 19 relics and 22 synergies remain available.
+
+Tested on Eclipse 1.2.3 on PC. Android performance and reported third-party mod conflicts remain unverified.
+
 ## 2.5.5 — Winter Modern
 
 ### Interface
