@@ -6,15 +6,15 @@
 ![Eclipse](https://img.shields.io/badge/Eclipse-1.2.3-3679b5)
 ![Status](https://img.shields.io/badge/status-Beta-64748b)
 ![Languages](https://img.shields.io/badge/languages-EN%20%7C%20RU-3679b5)
-![GitHub downloads](https://img.shields.io/github/downloads/hackerjeka123/PersonalGameplayManager-Feedback/total?label=GitHub%20downloads&color=3679b5)
+![GitHub downloads](https://img.shields.io/github/downloads/devour3dddd/PersonalGameplayManager-Feedback/total?label=GitHub%20downloads&color=3679b5)
 
 **PGM** is an optional offline gameplay toolkit for Project Eclipse / Shadow Fight 2.
 
-[Releases](https://github.com/hackerjeka123/PersonalGameplayManager-Feedback/releases) · [Changelog](CHANGELOG.md) · [Report a bug](https://github.com/hackerjeka123/PersonalGameplayManager-Feedback/issues/new?template=bug_report.yml) · [Discord](https://discord.gg/HvujzhYUbR) · [Русский](#русский)
+[Releases](https://github.com/devour3dddd/PersonalGameplayManager-Feedback/releases) · [Changelog](CHANGELOG.md) · [Report a bug](https://github.com/devour3dddd/PersonalGameplayManager-Feedback/issues/new?template=bug_report.yml) · [Discord](https://discord.gg/HvujzhYUbR) · [Русский](#русский)
 
 ## Download and installation
 
-**[Download PGM 2.5.6 — Economy Fix (ZIP)](https://github.com/hackerjeka123/PersonalGameplayManager-Feedback/releases/download/2.5.6/PersonalGameplayManager-2.5.6-EconomyFix.zip)** · [Release page](https://github.com/hackerjeka123/PersonalGameplayManager-Feedback/releases/tag/2.5.6)
+**[Download PGM 2.5.6 — Economy Fix (ZIP)](https://github.com/devour3dddd/PersonalGameplayManager-Feedback/releases/download/2.5.6/PersonalGameplayManager-2.5.6-EconomyFix.zip)** · [Release page](https://github.com/devour3dddd/PersonalGameplayManager-Feedback/releases/tag/2.5.6)
 
 Also available in the official Project Eclipse Discord forum, **mod-releases**.
 
@@ -59,9 +59,9 @@ Tested on Eclipse 1.2.3. Other versions and all mod combinations are not guarant
 
 Use the existing issue forms:
 
-- [Bug report](https://github.com/hackerjeka123/PersonalGameplayManager-Feedback/issues/new?template=bug_report.yml)
-- [Feature request](https://github.com/hackerjeka123/PersonalGameplayManager-Feedback/issues/new?template=feature_request.yml)
-- [General feedback](https://github.com/hackerjeka123/PersonalGameplayManager-Feedback/issues/new?template=general_feedback.yml)
+- [Bug report](https://github.com/devour3dddd/PersonalGameplayManager-Feedback/issues/new?template=bug_report.yml)
+- [Feature request](https://github.com/devour3dddd/PersonalGameplayManager-Feedback/issues/new?template=feature_request.yml)
+- [General feedback](https://github.com/devour3dddd/PersonalGameplayManager-Feedback/issues/new?template=general_feedback.yml)
 
 Include your PGM and Eclipse versions, relevant settings, steps to reproduce, expected and actual behavior, and relevant screenshots or log excerpts. Search existing reports first. Remove personal information from logs; do not share credentials or full save files publicly.
 
@@ -75,9 +75,9 @@ Include your PGM and Eclipse versions, relevant settings, steps to reproduce, ex
 
 Зимнюю тему можно отключить и включить в настройках модов Eclipse; после переключения откройте PGM заново.
 
-**Установка:** [скачайте ZIP с GitHub](https://github.com/hackerjeka123/PersonalGameplayManager-Feedback/releases/download/2.5.6/PersonalGameplayManager-2.5.6-EconomyFix.zip), затем выберите **Моды → Install ZIP**. Перед обновлением сделайте резервную копию сохранений. Все опубликованные версии доступны в разделе [Releases](https://github.com/hackerjeka123/PersonalGameplayManager-Feedback/releases).
+**Установка:** [скачайте ZIP с GitHub](https://github.com/devour3dddd/PersonalGameplayManager-Feedback/releases/download/2.5.6/PersonalGameplayManager-2.5.6-EconomyFix.zip), затем выберите **Моды → Install ZIP**. Перед обновлением сделайте резервную копию сохранений. Все опубликованные версии доступны в разделе [Releases](https://github.com/devour3dddd/PersonalGameplayManager-Feedback/releases).
 
-[Список изменений](CHANGELOG.md) · [Сообщить об ошибке](https://github.com/hackerjeka123/PersonalGameplayManager-Feedback/issues/new/choose) · [Discord PGM](https://discord.gg/HvujzhYUbR)
+[Список изменений](CHANGELOG.md) · [Сообщить об ошибке](https://github.com/devour3dddd/PersonalGameplayManager-Feedback/issues/new/choose) · [Discord PGM](https://discord.gg/HvujzhYUbR)
 
 ---
 
