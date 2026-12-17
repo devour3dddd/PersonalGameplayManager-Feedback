@@ -6,6 +6,7 @@
 ![Eclipse](https://img.shields.io/badge/Eclipse-1.2.3-3679b5)
 ![Status](https://img.shields.io/badge/status-Beta-64748b)
 ![Languages](https://img.shields.io/badge/languages-EN%20%7C%20RU-3679b5)
+![GitHub downloads](https://img.shields.io/github/downloads/hackerjeka123/PersonalGameplayManager-Feedback/total?label=GitHub%20downloads&color=3679b5)
 
 **PGM** is an optional offline gameplay toolkit for Project Eclipse / Shadow Fight 2.
 
@@ -13,7 +14,9 @@
 
 ## Download and installation
 
-Version 2.5.5 has been published in the official Project Eclipse Discord forum, **mod-releases**, under **PersonalGameplayManager — 2.5.5 | Winter Modern**. GitHub release assets are not yet attached; use the Discord forum until the ZIP is available under Releases.
+**[Download PGM 2.5.5 — Winter Modern (ZIP)](https://github.com/hackerjeka123/PersonalGameplayManager-Feedback/releases/download/2.5.5/PersonalGameplayManager-2.5.5-WinterModern-r2.zip)** · [Release page](https://github.com/hackerjeka123/PersonalGameplayManager-Feedback/releases/tag/2.5.5)
+
+Also available in the official Project Eclipse Discord forum, **mod-releases**.
 
 1. Download the mod ZIP (do not extract it).
 2. In Eclipse, open **Mods → Install ZIP** and select the archive.
@@ -63,7 +66,7 @@ Include your PGM and Eclipse versions, relevant settings, steps to reproduce, ex
 
 Зимнюю тему можно отключить и включить в настройках модов Eclipse; после переключения откройте PGM заново.
 
-**Установка:** скачайте ZIP из официального форума Project Eclipse Discord, раздел mod-releases, затем выберите **Моды → Install ZIP**. Перед обновлением сделайте резервную копию сохранений. Архивы GitHub будут доступны после загрузки в Releases.
+**Установка:** [скачайте ZIP с GitHub](https://github.com/hackerjeka123/PersonalGameplayManager-Feedback/releases/download/2.5.5/PersonalGameplayManager-2.5.5-WinterModern-r2.zip), затем выберите **Моды → Install ZIP**. Перед обновлением сделайте резервную копию сохранений. Все опубликованные версии доступны в разделе [Releases](https://github.com/hackerjeka123/PersonalGameplayManager-Feedback/releases).
 
 [Список изменений](CHANGELOG.md) · [Сообщить об ошибке](https://github.com/hackerjeka123/PersonalGameplayManager-Feedback/issues/new/choose) · [Discord PGM](https://discord.gg/HvujzhYUbR)
 
