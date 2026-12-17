@@ -1,8 +1,8 @@
 # Personal Gameplay Manager
 
-### 2.5.5 — Winter Modern · Beta
+### 2.5.6 — Economy Fix · Beta
 
-![Version](https://img.shields.io/badge/version-2.5.5-3679b5)
+![Version](https://img.shields.io/badge/version-2.5.6-3679b5)
 ![Eclipse](https://img.shields.io/badge/Eclipse-1.2.3-3679b5)
 ![Status](https://img.shields.io/badge/status-Beta-64748b)
 ![Languages](https://img.shields.io/badge/languages-EN%20%7C%20RU-3679b5)
@@ -14,7 +14,7 @@
 
 ## Download and installation
 
-**[Download PGM 2.5.5 — Winter Modern (ZIP)](https://github.com/hackerjeka123/PersonalGameplayManager-Feedback/releases/download/2.5.5/PersonalGameplayManager-2.5.5-WinterModern-r2.zip)** · [Release page](https://github.com/hackerjeka123/PersonalGameplayManager-Feedback/releases/tag/2.5.5)
+**[Download PGM 2.5.6 — Economy Fix (ZIP)](https://github.com/hackerjeka123/PersonalGameplayManager-Feedback/releases/download/2.5.6/PersonalGameplayManager-2.5.6-EconomyFix.zip)** · [Release page](https://github.com/hackerjeka123/PersonalGameplayManager-Feedback/releases/tag/2.5.6)
 
 Also available in the official Project Eclipse Discord forum, **mod-releases**.
 
@@ -23,6 +23,13 @@ Also available in the official Project Eclipse Discord forum, **mod-releases**.
 3. Enable PGM if needed and open it using the in-game launcher or Dojo entry.
 
 Back up your campaign before updating. Keep the existing mod ID `local.generous_economy`. Thunderstore distribution and automatic updates through that service are discontinued for Project Eclipse.
+
+## Latest update — Economy Fix
+
+- Fixed upgrading enchanted equipment.
+- Separate purchase and upgrade discounts with adjustable prices (1%, 50%, or 100% of the original cost).
+- Original payment currencies, existing settings and profiles are preserved.
+- Reopen the shop after changing discount settings.
 
 ## Winter Modern
 
@@ -60,13 +67,15 @@ Include your PGM and Eclipse versions, relevant settings, steps to reproduce, ex
 
 ## Русский
 
-**PGM 2.5.5 — Winter Modern** — дополнительный набор игровых механик и настроек для Project Eclipse. Включает 19 реликвий, 22 синергии, тренировочный полигон, боевой журнал, комплект Титана, Арсенал Подземного мира и настраиваемые преимущества.
+**PGM 2.5.6 — Economy Fix** — дополнительный набор игровых механик и настроек для Project Eclipse. Включает 19 реликвий, 22 синергии, тренировочный полигон, боевой журнал, комплект Титана, Арсенал Подземного мира и настраиваемые преимущества.
 
-В обновлении переработан интерфейс, добавлено зимнее оформление, оптимизированы ресурсы и исправлена механика гарпуна Титана. Mind Throw автоматически выдаётся владельцам комплекта после победы над Отшельником.
+В версии 2.5.6 исправлено улучшение зачарованной экипировки, разделены скидки на покупки и улучшения, добавлен выбор стоимости 1%, 50% или 100%. После изменения скидок откройте магазин заново.
+
+В Winter Modern переработан интерфейс, добавлено зимнее оформление, оптимизированы ресурсы и исправлена механика гарпуна Титана. Mind Throw автоматически выдаётся владельцам комплекта после победы над Отшельником.
 
 Зимнюю тему можно отключить и включить в настройках модов Eclipse; после переключения откройте PGM заново.
 
-**Установка:** [скачайте ZIP с GitHub](https://github.com/hackerjeka123/PersonalGameplayManager-Feedback/releases/download/2.5.5/PersonalGameplayManager-2.5.5-WinterModern-r2.zip), затем выберите **Моды → Install ZIP**. Перед обновлением сделайте резервную копию сохранений. Все опубликованные версии доступны в разделе [Releases](https://github.com/hackerjeka123/PersonalGameplayManager-Feedback/releases).
+**Установка:** [скачайте ZIP с GitHub](https://github.com/hackerjeka123/PersonalGameplayManager-Feedback/releases/download/2.5.6/PersonalGameplayManager-2.5.6-EconomyFix.zip), затем выберите **Моды → Install ZIP**. Перед обновлением сделайте резервную копию сохранений. Все опубликованные версии доступны в разделе [Releases](https://github.com/hackerjeka123/PersonalGameplayManager-Feedback/releases).
 
 [Список изменений](CHANGELOG.md) · [Сообщить об ошибке](https://github.com/hackerjeka123/PersonalGameplayManager-Feedback/issues/new/choose) · [Discord PGM](https://discord.gg/HvujzhYUbR)
 
