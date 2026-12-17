@@ -1,58 +1,74 @@
-# Personal Gameplay Manager — Feedback Hub
+# Personal Gameplay Manager
 
-Welcome to the official feedback hub for **Personal Gameplay Manager (PGM)**, a gameplay customization mod for Project Eclipse.
+### 2.5.5 — Winter Modern · Beta
 
-This repository is dedicated to **support, bug reports, feature requests, and player feedback**. It does not contain the mod's source code or release packages.
+![Version](https://img.shields.io/badge/version-2.5.5-3679b5)
+![Eclipse](https://img.shields.io/badge/Eclipse-1.2.3-3679b5)
+![Status](https://img.shields.io/badge/status-Beta-64748b)
+![Languages](https://img.shields.io/badge/languages-EN%20%7C%20RU-3679b5)
 
-## Official links
+**PGM** is an optional offline gameplay toolkit for Project Eclipse / Shadow Fight 2.
 
-- **Download the mod:** [Personal Gameplay Manager on Thunderstore](https://thunderstore.io/c/project-eclipse/p/devteam/PersonalGameplayManager/)
-- **Report a bug:** [Open a Bug Report](https://github.com/hackerjeka123/PersonalGameplayManager-Feedback/issues/new?template=bug_report.yml)
-- **Suggest a feature:** [Submit a Feature Request](https://github.com/hackerjeka123/PersonalGameplayManager-Feedback/issues/new?template=feature_request.yml)
-- **General feedback or questions:** [Send General Feedback](https://github.com/hackerjeka123/PersonalGameplayManager-Feedback/issues/new?template=general_feedback.yml)
+[Releases](https://github.com/hackerjeka123/PersonalGameplayManager-Feedback/releases) · [Changelog](CHANGELOG.md) · [Report a bug](https://github.com/hackerjeka123/PersonalGameplayManager-Feedback/issues/new?template=bug_report.yml) · [Discord](https://discord.gg/HvujzhYUbR) · [Русский](#русский)
 
-## How to use this hub
+## Download and installation
 
-Open the **Issues** tab and choose the form that best matches your message:
+Version 2.5.5 has been published in the official Project Eclipse Discord forum, **mod-releases**, under **PersonalGameplayManager — 2.5.5 | Winter Modern**. GitHub release assets are not yet attached; use the Discord forum until the ZIP is available under Releases.
 
-| Form | Use it for |
+1. Download the mod ZIP (do not extract it).
+2. In Eclipse, open **Mods → Install ZIP** and select the archive.
+3. Enable PGM if needed and open it using the in-game launcher or Dojo entry.
+
+Back up your campaign before updating. Keep the existing mod ID `local.generous_economy`. Thunderstore distribution and automatic updates through that service are discontinued for Project Eclipse.
+
+## Winter Modern
+
+- Redesigned seasonal interface, glass panels, snowfall and winter landscapes.
+- Optional winter theme: open Eclipse Mod settings, toggle **PGM · Winter theme**, then reopen PGM. Disable it for Classic.
+- Lossless resource optimization and on-demand loading of localized text images.
+- Fixed Titan Set icons, native harpoon mechanics and four-second cooldown.
+- Mind Throw is granted to eligible Titan Set owners after defeating Hermit, without requiring DE128.
+
+[Read the changelog](CHANGELOG.md).
+
+## Main features
+
+| Feature | Description |
 | --- | --- |
-| **Bug report** | A feature fails, behaves unexpectedly, or causes an error. |
-| **Feature request** | An idea for a new option or an improvement to an existing feature. |
-| **General feedback** | Usability feedback, translation notes, questions, or general suggestions. |
+| Combat relics | 19 relics, four rarities, free reroll and optional effects |
+| Synergies | 17 pair and five triple combinations, catalog and previews |
+| Training arena | Three relic slots, saved builds, opponent settings and live statistics |
+| Combat Journal | Fight history, mode analytics and relic effectiveness |
+| Equipment | Titan Set and Underworld Arsenal |
+| Gameplay | Optional combat and economy modifiers, profiles and Vanilla Mode |
+| Interface | Winter Modern and Classic; Russian and English |
 
-Before opening an issue, please search existing reports to avoid duplicates. Keep the title specific and include enough detail for the maintainer to understand or reproduce the situation.
+## Support & compatibility
 
-## What to include in a bug report
+Tested on Eclipse 1.2.3. Other versions and all mod combinations are not guaranteed. A later independent DE128 reward may still duplicate the equivalent spell. Eclipse may restrict modded economy and item grants on the designated Main Save. PGM does not modify XP or player level.
 
-Please provide, where applicable:
+Use the existing issue forms:
 
-1. Personal Gameplay Manager version.
-2. Project Eclipse / game version.
-3. The affected section and the settings that were enabled.
-4. Clear steps to reproduce the issue.
-5. What you expected to happen and what actually happened.
-6. A screenshot or a short, relevant error excerpt.
+- [Bug report](https://github.com/hackerjeka123/PersonalGameplayManager-Feedback/issues/new?template=bug_report.yml)
+- [Feature request](https://github.com/hackerjeka123/PersonalGameplayManager-Feedback/issues/new?template=feature_request.yml)
+- [General feedback](https://github.com/hackerjeka123/PersonalGameplayManager-Feedback/issues/new?template=general_feedback.yml)
 
-Reports like “it is broken” are difficult to investigate. Exact steps and version details make it much easier to identify the cause.
+Include your PGM and Eclipse versions, relevant settings, steps to reproduce, expected and actual behavior, and relevant screenshots or log excerpts. Search existing reports first. Remove personal information from logs; do not share credentials or full save files publicly.
 
-## Feature requests
+## Русский
 
-Explain the gameplay problem or inconvenience first, then describe the solution you have in mind. Optional switches, defaults, and examples are useful. Requests are reviewed, but **not every suggestion can be implemented**; feasibility, compatibility, and save safety matter.
+**PGM 2.5.5 — Winter Modern** — дополнительный набор игровых механик и настроек для Project Eclipse. Включает 19 реликвий, 22 синергии, тренировочный полигон, боевой журнал, комплект Титана, Арсенал Подземного мира и настраиваемые преимущества.
 
-## Privacy and safety
+В обновлении переработан интерфейс, добавлено зимнее оформление, оптимизированы ресурсы и исправлена механика гарпуна Титана. Mind Throw автоматически выдаётся владельцам комплекта после победы над Отшельником.
 
-- Never post passwords, access tokens, account credentials, or private account information.
-- Remove personal usernames, local file paths, and unrelated information from screenshots and logs where possible.
-- Do not upload complete save files unless the maintainer specifically asks for one and explains why it is needed.
+Зимнюю тему можно отключить и включить в настройках модов Eclipse; после переключения откройте PGM заново.
 
-## Known platform limitation
+**Установка:** скачайте ZIP из официального форума Project Eclipse Discord, раздел mod-releases, затем выберите **Моды → Install ZIP**. Перед обновлением сделайте резервную копию сохранений. Архивы GitHub будут доступны после загрузки в Releases.
 
-Project Eclipse may restrict some modded economy behavior on the designated Main Save. Check the mod's Thunderstore page and in-game notices before reporting an economy restriction as a PGM bug.
+[Список изменений](CHANGELOG.md) · [Сообщить об ошибке](https://github.com/hackerjeka123/PersonalGameplayManager-Feedback/issues/new/choose) · [Discord PGM](https://discord.gg/HvujzhYUbR)
 
-## Maintainer and publisher
+---
 
-- **Author / maintainer:** `devoured`
-- **Thunderstore publisher team:** `devteam`
+Author and maintainer: **devoured** · Former Thunderstore team: **devteam**.
 
-Please keep discussions respectful and focused on improving PGM. Thank you for helping make the mod better!
+This repository hosts public project information and feedback. The private development repository is not published here.
