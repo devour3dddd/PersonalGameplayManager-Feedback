@@ -1,5 +1,18 @@
 # Changelog
 
+## 2.5.7 — Titan & Combat Update
+
+- Fixed Titan's Mind Throw unlock and recovery on older saves, including free recovery for eligible full-set owners after defeating Hermit.
+- Fixed harpoon mechanics and Titan set permit redemption; repeated redemption does not consume another permit or grant duplicate magic.
+- Added **Hide PGM buttons** in Eclipse mod settings; buttons can be restored without restarting.
+- Fixed stale redemption messages in Titan and Underworld Arsenal menus.
+- Optimized UI code and fixed Lua errors.
+- Updated compatibility with Eclipse 1.2.5.
+
+The requested ×30 enemy health multiplier was investigated but is not reliably supported by the current Eclipse API for existing campaign enemies.
+
+Two editions are available: DE128 (requires DE128 0.90.x) and Core (without DE128). Install only one. Existing settings and save compatibility are preserved. Tested on Eclipse 1.2.5 on PC.
+
 ## 2.5.6 — Economy Fix
 
 - Fixed missing upgrade buttons for enchanted equipment when PGM discounts are enabled.
